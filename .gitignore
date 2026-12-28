@@ -29,10 +29,13 @@ paper/figures/ppt_preview_pngs/
 *.pptx
 *.pdf
 
-# Large raw experiment datasets, rendered frames & videos
+# Large raw experiment datasets, rendered frames & videos (allow curated showcase mp4s)
 experiments/
-demos/
-*.mp4
+demos/*
+!demos/isaac_6scenarios_showcase/
+demos/isaac_6scenarios_showcase/*
+!demos/isaac_6scenarios_showcase/videos/
+demos/isaac_6scenarios_showcase/videos/00_FULL_HRC_6Scenarios_Showcase.mp4
 *.avi
 *.mov
 *.hdf5

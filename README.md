@@ -28,10 +28,24 @@
 ### 2.1 Isaac Sim 6.0.1 拟人手与未见工具防过拟合协作工位
 ![Isaac Sim 3D Workstation Storyboard](paper/figures/fig_story1_workstation_4frames.png)
 
-### 2.2 三模块快慢协同系统总体架构与网络原理
+### 2.2 仿真演示视频 | Isaac Sim 6.0.1 Showcase Videos
+
+- 🎬 **完整 7 场景合集演示（推荐观看）**：[00_FULL_HRC_7Scenarios_Showcase.mp4](demos/isaac_6scenarios_showcase/videos/00_FULL_HRC_7Scenarios_Showcase.mp4)（15.0 MB）
+
+| 场景编号 | 演示内容 | 视频链接 |
+|---|---|---|
+| 场景 01 | 去慢系统（仅快控）：人手伸手时反复退让与争抢对比 | [01_fast_only_compete.mp4](demos/isaac_6scenarios_showcase/videos/01_fast_only_compete.mp4) |
+| 场景 02 | 完整系统：主动委派与人机平滑交接 | [02_active_delegation_handover.mp4](demos/isaac_6scenarios_showcase/videos/02_active_delegation_handover.mp4) |
+| 场景 03 | 人手犹豫徘徊与横穿作业通道时的平滑避让 | [03_hesitate_and_crossing.mp4](demos/isaac_6scenarios_showcase/videos/03_hesitate_and_crossing.mp4) |
+| 场景 04 | 高速突刺逼近与 `0.85 s` 预测主动外撤安全盾 | [04_highspeed_lunge_retreat.mp4](demos/isaac_6scenarios_showcase/videos/04_highspeed_lunge_retreat.mp4) |
+| 场景 05 | RSAS 抓后突发取消隔离（`0.14 m` 安全撤离恢复） | [05_rsas_post_grasp_quarantine.mp4](demos/isaac_6scenarios_showcase/videos/05_rsas_post_grasp_quarantine.mp4) |
+| 场景 06 | 手持工具经过与口头禁止委派下的误委派抑制 | [06_tool_busy_and_prohibit.mp4](demos/isaac_6scenarios_showcase/videos/06_tool_busy_and_prohibit.mp4) |
+| 场景 07 | 随机间隔传送带连续流人机协作分拣 | [07_random_conveyor_stream.mp4](demos/isaac_6scenarios_showcase/videos/07_random_conveyor_stream.mp4) |
+
+### 2.3 三模块快慢协同系统总体架构与网络原理
 ![System Architecture and Network Schematic](paper/figures/fig_embodied2_net_arch.png)
 
-### 2.3 RSAS 十阶段所有权状态机与对抗协议消融
+### 2.4 RSAS 十阶段所有权状态机与对抗协议消融
 ![RSAS Ownership Automaton and Adversarial Replay](paper/figures/fig_r2_3_rsas_fsm_and_tiers.png)
 
 ---
