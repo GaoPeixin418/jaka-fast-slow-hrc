@@ -1,0 +1,5 @@
+# Mark offline HTML inspection dashboards as generated so GitHub detects Python as the primary language
+viewer/** linguist-generated=true
+viewer/*.html linguist-detectable=false
+*.bat linguist-detectable=false
+*.cmd linguist-detectable=false
