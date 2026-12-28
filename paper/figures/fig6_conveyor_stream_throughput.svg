@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420">
+<style>text{font-family:"Microsoft YaHei",Arial,sans-serif;fill:#0f172a} .ttl{font-size:12.5px;font-weight:700} .ax{font-size:9px;fill:#475569} .val{font-size:9px;font-weight:700}</style>
+<rect width="1040" height="420" fill="#ffffff"/>
+<text x="520" y="23" text-anchor="middle" style="font-size:14.5px;font-weight:700">High-Cadence Random Conveyor Stream Benchmark (3,300 Balls, 0.062–0.078 m/s, 100% Collision-Free)</text>
+<text x="274.5" y="48" text-anchor="middle" class="ttl">(a) Capture Success Rate: Clean vs 3 cm Tracking Noise (300 Balls/Group)</text>
+<line x1="52" y1="348" x2="497" y2="348" stroke="#94a3b8"/>
+<line x1="52" y1="58" x2="52" y2="348" stroke="#94a3b8"/>
+<rect x="76" y="164.3" width="32" height="183.7" fill="#60a5fa" rx="3"/>
+<text x="92" y="160.3" text-anchor="middle" class="val">72.0%</text>
+<rect x="112" y="165.1" width="32" height="182.9" fill="#1d4ed8" rx="3"/>
+<text x="128" y="161.1" text-anchor="middle" class="val" style="fill:#1d4ed8;">71.7%</text>
+<text x="110" y="362" text-anchor="middle" class="ax">M3a NaiveRule</text>
+<text x="110" y="373" text-anchor="middle" style="font-size:8.5px;fill:#64748b;">(3cm FD: 137)</text>
+<rect x="180" y="148.9" width="32" height="199.1" fill="#60a5fa" rx="3"/>
+<text x="196" y="144.9" text-anchor="middle" class="val">78.0%</text>
+<rect x="216" y="154.0" width="32" height="194.0" fill="#1d4ed8" rx="3"/>
+<text x="232" y="150.0" text-anchor="middle" class="val" style="fill:#1d4ed8;">76.0%</text>
+<text x="214" y="362" text-anchor="middle" class="ax">M3b StrongRule</text>
+<text x="214" y="373" text-anchor="middle" style="font-size:8.5px;fill:#64748b;">(3cm FD: 0)</text>
+<rect x="284" y="128.5" width="32" height="219.5" fill="#60a5fa" rx="3"/>
+<text x="300" y="124.5" text-anchor="middle" class="val">86.0%</text>
+<rect x="320" y="129.4" width="32" height="218.6" fill="#1d4ed8" rx="3"/>
+<text x="336" y="125.4" text-anchor="middle" class="val" style="fill:#1d4ed8;">85.7%</text>
+<text x="318" y="362" text-anchor="middle" class="ax">M5 1F-NoFlt</text>
+<text x="318" y="373" text-anchor="middle" style="font-size:8.5px;fill:#64748b;">(3cm FD: 84)</text>
+<rect x="388" y="136.2" width="32" height="211.8" fill="#60a5fa" rx="3"/>
+<text x="404" y="132.2" text-anchor="middle" class="val">83.0%</text>
+<rect x="424" y="128.5" width="32" height="219.5" fill="#1d4ed8" rx="3"/>
+<text x="440" y="124.5" text-anchor="middle" class="val" style="fill:#1d4ed8;">86.0%</text>
+<text x="422" y="362" text-anchor="middle" class="ax">M6 OursFull</text>
+<text x="422" y="373" text-anchor="middle" style="font-size:8.5px;fill:#64748b;">(3cm FD: 0)</text>
+<rect x="297" y="64" width="11" height="11" fill="#60a5fa"/><text x="312" y="73" class="ax">Clean</text>
+<rect x="364" y="64" width="11" height="11" fill="#1d4ed8"/><text x="379" y="73" class="ax">3 cm Noise</text>
+<text x="274.5" y="389" text-anchor="middle" class="ax">Under 3 cm Noise: M6 Ranks #1 (86.0%, 20.85 balls/min, 0 False Delegations)</text>
+<text x="777.5" y="48" text-anchor="middle" class="ttl">(b) Human-Intent Respect vs Shield Load &amp; Jerk (Clean 300-Ball Stream)</text>
+<line x1="555" y1="348" x2="1000" y2="348" stroke="#94a3b8"/>
+<line x1="555" y1="58" x2="555" y2="348" stroke="#94a3b8"/>
+<rect x="581" y="214.2" width="28" height="133.8" fill="#0d9488" rx="3"/>
+<text x="595" y="210.2" text-anchor="middle" class="val">38</text>
+<rect x="613" y="142.1" width="28" height="205.9" fill="#dc2626" rx="3"/>
+<text x="627" y="138.1" text-anchor="middle" class="val">317</text>
+<rect x="645" y="158.9" width="28" height="189.1" fill="#d97706" rx="3"/>
+<text x="659" y="154.9" text-anchor="middle" class="val">80.5</text>
+<text x="627" y="361" text-anchor="middle" class="ax">M1 FastOnly</text>
+<text x="627" y="372" text-anchor="middle" style="font-size:8px;fill:#64748b;">(Snatches 18 Human Balls)</text>
+<rect x="719" y="150.8" width="28" height="197.2" fill="#0d9488" rx="3"/>
+<text x="733" y="146.8" text-anchor="middle" class="val">56</text>
+<rect x="751" y="127.3" width="28" height="220.7" fill="#dc2626" rx="3"/>
+<text x="765" y="123.3" text-anchor="middle" class="val">340</text>
+<rect x="783" y="134.0" width="28" height="214.0" fill="#d97706" rx="3"/>
+<text x="797" y="130.0" text-anchor="middle" class="val">91.2</text>
+<text x="765" y="361" text-anchor="middle" class="ax">M4 Ours w/o RL</text>
+<text x="765" y="372" text-anchor="middle" style="font-size:8px;fill:#64748b;">(High Shield & Jerk)</text>
+<rect x="857" y="150.8" width="28" height="197.2" fill="#0d9488" rx="3"/>
+<text x="871" y="146.8" text-anchor="middle" class="val">56</text>
+<rect x="889" y="171.3" width="28" height="176.7" fill="#dc2626" rx="3"/>
+<text x="903" y="167.3" text-anchor="middle" class="val">272</text>
+<rect x="921" y="179.4" width="28" height="168.6" fill="#d97706" rx="3"/>
+<text x="935" y="175.4" text-anchor="middle" class="val">71.8</text>
+<text x="903" y="361" text-anchor="middle" class="ax">M6 Ours Full</text>
+<text x="903" y="372" text-anchor="middle" style="font-size:8px;fill:#64748b;">(Balanced HRC)</text>
+<rect x="675" y="64" width="10" height="10" fill="#0d9488"/><text x="689" y="72" class="ax">Human Balls (↑)</text>
+<rect x="780" y="64" width="10" height="10" fill="#dc2626"/><text x="794" y="72" class="ax">Shield/Shift (↓)</text>
+<rect x="885" y="64" width="10" height="10" fill="#d97706"/><text x="899" y="72" class="ax">Jerk (↓)</text>
+<text x="777.5" y="389" text-anchor="middle" class="ax">M6 Cuts Shield -20.0% &amp; Jerk -21.3% vs M4 (p=0.00025) While Respecting Human Goals</text>
+</svg>

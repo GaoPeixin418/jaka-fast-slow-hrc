@@ -1,0 +1,11 @@
+{
+  "intent_slow_human97_v1.npz": "8e768198fff95778fea46733edc9f1d4d544d020ae6603bdf8b1802934fb94f3",
+  "intent_slow_augmented_v1.npz": "cc0144a97c27b6281bab7cf350fc1bb17d870a8a63023f8dc8584b1aeb3ba33d",
+  "intent_slow_state_only_v1.npz": "2509ddbcfeae464db171939ccc6f5ca69dd9f6b271da43fe52be268d4deaf45d",
+  "intent_slow_single_frame_v1.npz": "22a4d005d5a0c1d5ddb7672e31f6e5a01e20e824ac517f92eb7ba026a7093d63",
+  "primary_human97_model": "intent_slow_aligned5_human97_v1.npz",
+  "primary_augmented_model": "intent_slow_aligned5_aug_v1.npz",
+  "intent_slow_aligned5_human97_v1.npz": "89456ea1b9d922bc8a6a00aeb9c4351609b5d36a09076289141a95d891bf8218",
+  "intent_slow_aligned5_aug_v1.npz": "84cc1050ee00bea188959015719abb2668a1bd9bd27c7ab5f46bebec9bb7ab6f",
+  "intent_slow_legacy3_aug_v1.npz": "0e2fdbe98377c6e08e41269b67c743a4fe1752bfa692d943dbe4688c79b5d0bf"
+}

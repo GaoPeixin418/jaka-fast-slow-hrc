@@ -1,0 +1,110 @@
+project:
+  name: "jaka_intent_aware_hrc_paper"
+  version: "phase1_v1"
+  seed: 42
+
+assets:
+  # Read-only references to original C-drive JAKA assets (never modified)
+  urdf_path: "C:/Users/GPX/Documents/Codex/2026-06-23/pybullet-vla-isaac/outputs/jaka_vla_cot_isaac_template/assets/jaka_legacy/jaka_zu7_v2/urdf/jaka_with_gripper_relative.urdf"
+  usd_path: "C:/Users/GPX/Documents/Codex/2026-06-23/pybullet-vla-isaac/outputs/jaka_vla_cot_isaac_template/assets/jaka_legacy/jaka_zu7_v2/usd/jaka_with_gripper.usd"
+  smolvlm_cache_root: "C:/Users/GPX/Documents/Codex/2026-06-23/pybullet-vla-isaac/outputs/jaka_vla_cot_isaac_template/outputs/vla"
+
+sim:
+  control_dt: 0.0333333333  # 30 Hz closed-loop control (matches lightweight RL dt)
+  isaac_render_dt: 0.0166666667  # 60 Hz for Isaac rendering
+  episode_seconds: 25.0
+
+robot:
+  base_position: [0.0, -0.58, 0.105]
+  base_quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+  ee_link_name: "right_gripper_base_link"
+  joint_names: ["joint_1", "joint_2", "joint_3", "joint_4", "joint_5", "joint_6"]
+  # Unfolded industrial elbow-up home posture (q2=-0.538 < 0): eliminates gripper-elbow mesh penetration!
+  home_q: [-1.263, -1.294, -0.538, -0.249, -3.142, -0.590]
+  ik_tcp_offset_xyz: [0.0, 0.0, 0.16]
+  ik_tool_axis_local: [0.0, 0.0, 1.0]
+  ik_target_tool_axis_world: [0.0, 0.0, -1.0]
+  ik_orientation_weight: 0.12
+  ik_damping: 0.045
+  ik_gain: 0.85
+  max_joint_delta_rad: 0.032
+  ik_posture_gain: 0.35
+  stage_posture_scale:
+    pre_grasp: 1.1
+    descend: 1.2
+    grasp: 1.2
+    lift: 1.5
+    place: 2.0
+    reset: 2.4
+    search: 0.5
+  # Self-collision protection with true physical JAKA link (5.5cm) + 3-finger gripper (5.0cm) radii
+  self_collision:
+    link_radius_m: 0.055
+    soft_margin_m: 0.075
+    hard_margin_m: 0.035
+    repulsive_gain: 1.5
+    wrist_reg_weight: 0.45
+  ee_floor_z: 0.22
+  wait_pose_tolerance_m: 0.035
+  stationary_joint_speed_rad_s: 0.05
+
+task:
+  reset_position: [0.30, -0.92, 0.52]
+  place_bins:
+    bin_left: [0.10, -0.82, 0.17]
+    bin_right: [0.55, -0.82, 0.17]
+  destination: "bin_left"
+  place_offset_xyz: [0.0, 0.0, 0.28]
+  pre_grasp_offset_xyz: [0.0, 0.0, 0.16]
+  grasp_offset_xyz: [0.0, 0.0, 0.087]
+  semantic_grasp_carry_offset_xyz: [0.0, 0.0, -0.055]
+  pre_grasp_tolerance_m: 0.095
+  grasp_tolerance_m: 0.075
+  grasp_xy_tolerance_m: 0.048
+  grasp_z_tolerance_m: 0.065
+  place_tolerance_m: 0.11
+  reset_tolerance_m: 0.10
+  conveyor:
+    position: [0.38, -1.02, 0.115]
+    speed_mps: 0.030
+    spawn_x_range: [0.18, 0.68]
+    exit_x: -0.20
+    y_range: [-1.055, -0.985]
+    z: 0.153
+  human_collection_y_threshold: -1.36
+  human_collection_z_min: 0.26
+
+human_obstacle:
+  radius: 0.035
+  length: 0.34
+  nominal_axis: [0.0, 1.0, 0.0]
+  workpoint_offset_xyz: [0.0, 0.11, 0.0]
+  grasp_radius_m: 0.065
+
+safety:
+  enabled: true
+  # Repaired Safety-v3.2-r2 contract: forecasts exogenous human TTC + single-step robot motion
+  safe_distance: 0.22
+  hard_stop_distance: 0.105
+  prediction_horizon_s: 0.45
+  max_action_norm: 0.018
+  slow_down_gain: 0.25
+  active_retreat_enabled: true
+  active_retreat_trigger_distance: 0.135
+  active_retreat_pretrigger_distance: 0.205
+  active_retreat_release_distance: 0.245
+  active_retreat_min_closing_speed: 0.010
+  active_retreat_action_norm: 0.016
+  active_retreat_upward_bias: 0.30
+  active_retreat_hold_steps: 8
+  active_retreat_ttc_horizon_s: 0.85
+  active_retreat_probe_radius: 0.040
+  active_retreat_min_clearance_gain: 0.001
+  publishable_clearance_gate_m: 0.080
+
+semantic_gate:
+  delegate_min_confidence: 0.85
+  max_result_age_s: 0.80
+  delegate_confirm_count: 2
+  offer_expiry_s: 2.0
+  reserved_lease_s: 4.5

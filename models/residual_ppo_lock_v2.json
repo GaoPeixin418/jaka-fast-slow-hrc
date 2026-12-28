@@ -1,0 +1,15 @@
+{
+  "version": "v2_task_first_safety_aware",
+  "model_zip": "D:\\jaka_vla_paper\\models\\residual_ppo_fast_agent_v2.zip",
+  "actor_npz": "D:\\jaka_vla_paper\\models\\residual_ppo_fast_actor_v2.npz",
+  "actor_sha256": "e747b8d5d3f3970925ae902d06b2050500d155d6066fbc321a1a5a694ce23ad1",
+  "residual_scale": 0.015,
+  "total_timesteps": 229376,
+  "train_seconds": 375.27,
+  "max_export_diff": 5.960464477539063e-08,
+  "held_out_eval_seeds": {
+    "clear": "16000-16019",
+    "shared_crossing": "16020-16039",
+    "dynamic_corridor": "16040-16059"
+  }
+}

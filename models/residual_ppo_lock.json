@@ -1,0 +1,14 @@
+{
+  "model_zip": "D:\\jaka_vla_paper\\models\\residual_ppo_fast_agent.zip",
+  "actor_npz": "D:\\jaka_vla_paper\\models\\residual_ppo_fast_actor.npz",
+  "actor_sha256": "a05a672a81c1776b1acfe04accb1815c8d50bae909ddcb22f3338e9e1f096670",
+  "residual_scale": 0.018,
+  "total_timesteps": 163840,
+  "train_seconds": 275.29,
+  "max_export_diff": 8.940696716308594e-08,
+  "held_out_eval_seeds": {
+    "clear": "15000-15019",
+    "shared_crossing": "15020-15039",
+    "dynamic_corridor": "15040-15059"
+  }
+}

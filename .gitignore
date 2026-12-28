@@ -1,0 +1,39 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Isaac Sim runtime caches & temporary logs
+runtime_cache/
+runtime_cache_gui/
+runtime_cache_headless/
+*.log
+
+# Unpublished manuscripts, review notes, advisor slides & previews (keep only paper/figures/)
+paper/*
+!paper/figures/
+paper/figures/ppt_preview_pngs/
+*.docx
+*.pptx
+*.pdf
+
+# Large raw experiment datasets, rendered frames & videos
+experiments/
+demos/
+*.mp4
+*.avi
+*.mov
+*.hdf5
+*.h5

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="410" viewBox="0 0 1120 410">
+<style>text{font-family:"Microsoft YaHei",Arial,sans-serif;fill:#0f172a} .ttl{font-size:11.5px;font-weight:700} .ax{font-size:9px;fill:#475569} .val{font-size:9px;font-weight:700}</style>
+<rect width="1120" height="410" fill="#ffffff"/>
+<text x="560" y="23" text-anchor="middle" style="font-size:14.5px;font-weight:700">Multimodal Temporal Intent Slow System: Few-Shot Generalization, Visual-Busy Detection &amp; Noise Resilience</text>
+<text x="199.5" y="47" text-anchor="middle" class="ttl">(a) Pure-Human N=97 → 68 Unseen Boundaries</text>
+<line x1="42" y1="338" x2="357" y2="338" stroke="#94a3b8"/>
+<line x1="42" y1="56" x2="42" y2="338" stroke="#94a3b8"/>
+<rect x="56" y="184.9" width="40" height="153.1" fill="#94a3b8" rx="3"/>
+<text x="76" y="180.9" text-anchor="middle" class="val">60.3%</text>
+<text x="76" y="352" text-anchor="middle" class="ax">1-Frame</text>
+<rect x="116" y="135.2" width="40" height="202.8" fill="#cbd5e1" rx="3"/>
+<text x="136" y="131.2" text-anchor="middle" class="val">79.9%</text>
+<text x="136" y="352" text-anchor="middle" class="ax">Blank+Txt</text>
+<rect x="176" y="135.2" width="40" height="202.8" fill="#64748b" rx="3"/>
+<text x="196" y="131.2" text-anchor="middle" class="val">79.9%</text>
+<text x="196" y="352" text-anchor="middle" class="ax">StateHist</text>
+<rect x="236" y="125.4" width="40" height="212.6" fill="#60a5fa" rx="3"/>
+<text x="256" y="121.4" text-anchor="middle" class="val">83.8%</text>
+<text x="256" y="352" text-anchor="middle" class="ax">Legacy3F</text>
+<rect x="296" y="113.0" width="40" height="225.0" fill="#1d4ed8" rx="3"/>
+<text x="316" y="109.0" text-anchor="middle" class="val">88.7%</text>
+<text x="316" y="352" text-anchor="middle" class="ax">Ours-5F</text>
+<text x="199.5" y="371" text-anchor="middle" class="ax">Macro F1 (+8.8 pp over State/Blank, 0 Withdraw False Del)</text>
+<text x="562.5" y="47" text-anchor="middle" class="ttl">(b) Real Isaac 3D N=240 (No Cheat Busy Flag)</text>
+<line x1="395" y1="338" x2="730" y2="338" stroke="#94a3b8"/>
+<line x1="395" y1="56" x2="395" y2="338" stroke="#94a3b8"/>
+<rect x="411" y="153.4" width="42" height="184.6" fill="#d97706" rx="3"/>
+<text x="432" y="149.4" text-anchor="middle" class="val">72.7%</text>
+<text x="432" y="352" text-anchor="middle" class="ax">M3b Rule</text>
+<rect x="474" y="108.8" width="42" height="229.2" fill="#94a3b8" rx="3"/>
+<text x="495" y="104.8" text-anchor="middle" class="val">90.3%</text>
+<text x="495" y="352" text-anchor="middle" class="ax">Blank+Txt</text>
+<rect x="537" y="105.6" width="42" height="232.4" fill="#64748b" rx="3"/>
+<text x="558" y="101.6" text-anchor="middle" class="val">91.6%</text>
+<text x="558" y="352" text-anchor="middle" class="ax">StateHist</text>
+<rect x="600" y="104.2" width="42" height="233.8" fill="#0d9488" rx="3"/>
+<text x="621" y="100.2" text-anchor="middle" class="val">92.1%</text>
+<text x="621" y="352" text-anchor="middle" class="ax">VisualOnly</text>
+<rect x="663" y="101.1" width="42" height="236.9" fill="#1d4ed8" rx="3"/>
+<text x="684" y="97.1" text-anchor="middle" class="val">93.3%</text>
+<text x="684" y="352" text-anchor="middle" class="ax">Ours-VLM</text>
+<text x="562.5" y="371" text-anchor="middle" class="ax">Macro F1 (McNemar p&lt;1e-6 vs M3b; VisualOnly=92.1%)</text>
+<text x="933.0" y="47" text-anchor="middle" class="ttl">(c) 3D Tracking Noise &amp; 25% Dropout (N=240)</text>
+<line x1="768" y1="338" x2="1098" y2="338" stroke="#94a3b8"/>
+<line x1="768" y1="56" x2="768" y2="338" stroke="#94a3b8"/>
+<path d="M790.0,115.0 L861.5,117.8 L933.0,136.9 L1004.5,197.4 L1076.0,172.4" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<circle cx="790.0" cy="115.0" r="3.3" fill="#1d4ed8"/>
+<circle cx="861.5" cy="117.8" r="3.3" fill="#1d4ed8"/>
+<circle cx="933.0" cy="136.9" r="3.3" fill="#1d4ed8"/>
+<circle cx="1004.5" cy="197.4" r="3.3" fill="#1d4ed8"/>
+<circle cx="1076.0" cy="172.4" r="3.3" fill="#1d4ed8"/>
+<line x1="778" y1="276" x2="793" y2="276" stroke="#1d4ed8" stroke-width="2.4"/>
+<text x="798" y="279" class="ax">Ours: Temporal-Diff VLM</text>
+<path d="M790.0,120.6 L861.5,120.6 L933.0,120.6 L1004.5,120.6 L1076.0,120.6" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<circle cx="790.0" cy="120.6" r="3.3" fill="#0d9488"/>
+<circle cx="861.5" cy="120.6" r="3.3" fill="#0d9488"/>
+<circle cx="933.0" cy="120.6" r="3.3" fill="#0d9488"/>
+<circle cx="1004.5" cy="120.6" r="3.3" fill="#0d9488"/>
+<circle cx="1076.0" cy="120.6" r="3.3" fill="#0d9488"/>
+<line x1="778" y1="290" x2="793" y2="290" stroke="#0d9488" stroke-width="2.4"/>
+<text x="798" y="293" class="ax">SmolVLM2 Visual-Only</text>
+<path d="M790.0,123.1 L861.5,143.0 L933.0,166.2 L1004.5,222.5 L1076.0,208.0" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="790.0" cy="123.1" r="3.3" fill="#dc2626"/>
+<circle cx="861.5" cy="143.0" r="3.3" fill="#dc2626"/>
+<circle cx="933.0" cy="166.2" r="3.3" fill="#dc2626"/>
+<circle cx="1004.5" cy="222.5" r="3.3" fill="#dc2626"/>
+<circle cx="1076.0" cy="208.0" r="3.3" fill="#dc2626"/>
+<line x1="778" y1="304" x2="793" y2="304" stroke="#dc2626" stroke-width="2.4"/>
+<text x="798" y="307" class="ax">State-Only (No VLM)</text>
+<path d="M790.0,210.0 L861.5,220.0 L933.0,263.6 L1004.5,281.7 L1076.0,295.5" fill="none" stroke="#d97706" stroke-width="2.4"/>
+<circle cx="790.0" cy="210.0" r="3.3" fill="#d97706"/>
+<circle cx="861.5" cy="220.0" r="3.3" fill="#d97706"/>
+<circle cx="933.0" cy="263.6" r="3.3" fill="#d97706"/>
+<circle cx="1004.5" cy="281.7" r="3.3" fill="#d97706"/>
+<circle cx="1076.0" cy="295.5" r="3.3" fill="#d97706"/>
+<line x1="778" y1="318" x2="793" y2="318" stroke="#d97706" stroke-width="2.4"/>
+<text x="798" y="321" class="ax">M3b Strong Rule</text>
+<text x="790.0" y="352" text-anchor="middle" class="ax">0cm</text>
+<text x="861.5" y="352" text-anchor="middle" class="ax">2cm</text>
+<text x="933.0" y="352" text-anchor="middle" class="ax">4cm</text>
+<text x="1004.5" y="352" text-anchor="middle" class="ax">6cm</text>
+<text x="1076.0" y="352" text-anchor="middle" class="ax">4cm+Drop</text>
+<text x="933.0" y="371" text-anchor="middle" class="ax">Macro F1 (45%–100% Scale, Visual Stream Anchors Noise)</text>
+</svg>
